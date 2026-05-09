@@ -92,8 +92,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "TaskFlow is a modern offline-first to-do list and task scheduling application built with React and PWA technology. It allows users to manage daily tasks, set re" },
       { property: "og:description", content: "TaskFlow is a modern offline-first to-do list and task scheduling application built with React and PWA technology. It allows users to manage daily tasks, set re" },
       { name: "twitter:description", content: "TaskFlow is a modern offline-first to-do list and task scheduling application built with React and PWA technology. It allows users to manage daily tasks, set re" },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/3d1e47ed-0ac8-4861-b776-9b4d0369a75a" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/3d1e47ed-0ac8-4861-b776-9b4d0369a75a" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
     ],

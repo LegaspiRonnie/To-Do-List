@@ -106,19 +106,18 @@ export function InstallPrompt() {
     else if (isIOS()) setIosOpen(true);
   };
 
-  // Floating "Install" pill button (only when installable & not installed)
-  const showFab = !installed && (deferred || isIOS());
+  const showInstall = !installed && (deferred || isIOS());
 
   return (
     <>
-      {showFab && (
+      {showInstall && (
         <button
           onClick={openManually}
-          className="fixed bottom-24 left-4 z-40 flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-lg shadow-primary/30 transition hover:opacity-90"
+          className="rounded-xl p-2 text-muted-foreground hover:bg-muted hover:text-foreground"
           aria-label="Install app"
+          title="Install app"
         >
-          <Download className="h-4 w-4" />
-          Install app
+          <Download className="h-5 w-5" />
         </button>
       )}
 
